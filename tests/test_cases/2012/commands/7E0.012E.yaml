@@ -1,0 +1,11 @@
+command_id: 7E0.012E
+test_cases:
+- expected_values:
+    EVAP_PCT: 2.7451
+  response: 7E803412E07
+- expected_values:
+    EVAP_PCT: 20.78431
+  response: 7E803412E35
+- expected_values:
+    EVAP_PCT: 21.17647
+  response: 7E803412E36
