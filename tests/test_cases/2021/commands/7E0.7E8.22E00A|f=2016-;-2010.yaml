@@ -1,4 +1,4 @@
-command_id: 7E0.7E8.22E00A
+command_id: 7E0.7E8.22E00A|f=2016-;-2010
 test_cases:
 - expected_values:
     SPORTAGE_KNOCK_RETARD_1: -0.2

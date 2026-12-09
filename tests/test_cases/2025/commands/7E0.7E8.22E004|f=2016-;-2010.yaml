@@ -1,4 +1,4 @@
-command_id: 7E0.7E8.22E004
+command_id: 7E0.7E8.22E004|f=2016-;-2010
 test_cases:
 - expected_values:
     SPORTAGE_22E004: 100
