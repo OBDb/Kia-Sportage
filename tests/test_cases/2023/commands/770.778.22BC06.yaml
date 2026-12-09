@@ -6,6 +6,11 @@ test_cases:
     778100B62BC06B40000
     778210000000000AAAA
 - expected_values:
+    SPORTAGE_BRAKE_LIGHT: 44
+  response: |-
+    778100B62BC06B40000
+    77821002C000000AAAA
+- expected_values:
     SPORTAGE_BRAKE_LIGHT: 45
   response: |-
     778100B62BC06B40000
