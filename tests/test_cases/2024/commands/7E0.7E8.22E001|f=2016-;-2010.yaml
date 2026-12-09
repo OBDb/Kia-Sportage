@@ -1,4 +1,4 @@
-command_id: 7E0.7E8.22E001
+command_id: 7E0.7E8.22E001|f=2016-;-2010
 test_cases:
 - expected_values:
     SPORTAGE_EIT: 52.5
