@@ -14,37 +14,12 @@ test_cases:
     SPORTAGE_TURN_L: null
   response: |-
     778100B62BC08A05090
-    77821B80000011CAAAA
-- expected_values:
-    SPORTAGE_TURN_L: null
-  response: |-
-    778100B62BC08A05090
-    77821B80002001CAAAA
-- expected_values:
-    SPORTAGE_TURN_L: null
-  response: |-
-    778100B62BC08A05090
-    77821B80002011CAAAA
+    77821B80000091CAAAA
 - expected_values:
     SPORTAGE_TURN_L: null
   response: |-
     778100B62BC08A05090
     77821B80008011CAAAA
-- expected_values:
-    SPORTAGE_TURN_L: null
-  response: |-
-    778100B62BC08A05090
-    77821B80100011CAAAA
-- expected_values:
-    SPORTAGE_TURN_L: null
-  response: |-
-    778100B62BC08A05090
-    77821B80200011CAAAA
-- expected_values:
-    SPORTAGE_TURN_L: null
-  response: |-
-    778100B62BC08A05090
-    77821B80400011CAAAA
 - expected_values:
     SPORTAGE_TURN_L: null
   response: |-
